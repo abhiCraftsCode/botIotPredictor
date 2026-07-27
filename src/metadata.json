@@ -1,0 +1,25 @@
+{
+    "paths": {
+        "model": "/content/drive/MyDrive/Colab Notebooks/models/knnrand.joblib",
+        "scaler": "/content/drive/MyDrive/Colab Notebooks/models/scaler.joblib"
+    },
+    "features": [
+        "flgs", "proto", "sport", "dport", "state", "dur", "mean", "stddev",
+       "sum", "spkts", "dpkts", "sbytes", "dbytes", "srate", "drate"
+    ],
+    "target":"attack",
+    "mappings": {
+        "proto": {
+            "arp": 1, "tcp": 2, "udp": 3, "icmp": 4, 
+            "ipv6-icmp": 5, "igmp": 6, "rarp": 7
+        },
+        "state": {
+            "CON": 1, "INT": 2, "RST": 3, "FIN": 4, "URP": 5, "NRS": 6,
+            "REQ": 7, "PAR": 8, "ECO": 9, "TST": 10, "MAS": 11, "CLO": 12
+        },
+        "flgs": {
+            "e": 1, "ed": 2, "eU": 3, "e&": 4, "es": 5, "e*": 6, "eg": 7,
+            "eD": 8, "edD": 9, "eF": 10, "er": 11, "et": 12, "edS": 13
+        }
+    }
+}
